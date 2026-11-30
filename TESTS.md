@@ -15,4 +15,4 @@ Register of all tests, sorted by the [FEATURES.md](FEATURES.md) number each test
 
 ## Workflow contract
 
-- **F5** `tests/workflow-contract.sh` of `mwaeckerlin/scratch` — the reusable workflow selects exactly the images a repository publishes; this repository calls it from `.github/workflows/docker.yml`.
+- **F5** `tests/workflow-contract.sh` of `mwaeckerlin/scratch` — the reusable workflow selects exactly the images a repository publishes and the tags it writes; this repository calls it from `.github/workflows/docker.yml`.
